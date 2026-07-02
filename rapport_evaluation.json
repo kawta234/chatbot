@@ -1,0 +1,466 @@
+{
+  "score_global": 0.819,
+  "nb_questions": 30,
+  "duree_totale_s": 127.31,
+  "resultats": [
+    {
+      "id": 1,
+      "categorie": "frais",
+      "difficulte": "facile",
+      "question": "Quel est le montant des frais d'inscription annuels pour la formation initiale ?",
+      "reponse": "Le montant des frais d'inscription annuels pour la formation initiale à l'École Hightech est de 3 000 Dhs, payables chaque année à l'inscription.",
+      "score": 0.67,
+      "trouves": [
+        "inscription",
+        "an"
+      ],
+      "manquants": [
+        "3000"
+      ],
+      "duree_s": 5.2
+    },
+    {
+      "id": 2,
+      "categorie": "frais",
+      "difficulte": "facile",
+      "question": "Combien coûtent les frais de dossier à l'École High-Tech ?",
+      "reponse": "Les frais de dossier à l'École High-Tech sont de 200 Dhs, payables une seule fois à l’inscription.",
+      "score": 0.67,
+      "trouves": [
+        "200",
+        "dossier"
+      ],
+      "manquants": [
+        "une fois"
+      ],
+      "duree_s": 3.56
+    },
+    {
+      "id": 3,
+      "categorie": "frais",
+      "difficulte": "facile",
+      "question": "Quel est le montant de la scolarité mensuelle pour un étudiant en 1ère, 2ème ou 3ème année en formation initiale ?",
+      "reponse": "Pour un étudiant en 1ère, 2ème ou 3ème année en formation initiale à l'École Hightech, le montant de la scolarité mensuelle est de :\n\n- 3 950 Dhs par mois pour l'École d'Ingénierie et l'École de Management.\n\nN'oubliez pas qu'il y a également des frais d'inscription annuels (3 000 Dhs) et des frais de dossier à l’inscription (200 Dhs, payables une seule fois).",
+      "score": 1.0,
+      "trouves": [
+        "3 950",
+        "mois"
+      ],
+      "manquants": [],
+      "duree_s": 4.08
+    },
+    {
+      "id": 4,
+      "categorie": "frais",
+      "difficulte": "facile",
+      "question": "Quel est le montant de la scolarité annuelle pour un étudiant en 4ème ou 5ème année en formation initiale ?",
+      "reponse": "Le montant de la scolarité annuelle pour un étudiant en 4ème ou 5ème année en formation initiale à l'École Hightech est de :\n\n- 35 550 Dhs ou 39 600 Dhs par an (selon le programme choisi : École d'Ingénierie ou École de Management).\n\nÀ cela s’ajoutent :\n- Frais d’inscription : 3 000 Dhs par an\n- Frais de dossier : 200 Dhs (à payer une seule fois à l’inscription)\n\nDes réductions et bourses sont possibles selon certaines conditions (mention au bac, fratrie, paiement annuel, etc.).",
+      "score": 1.0,
+      "trouves": [
+        "39 600",
+        "annuelle"
+      ],
+      "manquants": [],
+      "duree_s": 4.88
+    },
+    {
+      "id": 5,
+      "categorie": "frais",
+      "difficulte": "moyen",
+      "question": "Quel est le montant de la scolarité par trimestre pour les 1ère, 2ème et 3ème années en formation initiale ?",
+      "reponse": "Le montant de la scolarité par trimestre en formation initiale à l'École Hightech est le suivant :\n\n- 1ère, 2ème et 3ème années : **11 850 Dhs** par trimestre.\n\nCe tarif concerne aussi bien l'École d'Ingénierie que l'École de Management.",
+      "score": 1.0,
+      "trouves": [
+        "11 850",
+        "trimestre"
+      ],
+      "manquants": [],
+      "duree_s": 4.4
+    },
+    {
+      "id": 6,
+      "categorie": "réductions",
+      "difficulte": "facile",
+      "question": "Quelle réduction est accordée aux étudiants ayant obtenu la mention 'très bien' au baccalauréat ?",
+      "reponse": "Les étudiants ayant obtenu la mention \"très bien\" au baccalauréat bénéficient d'une réduction de 20% sur les frais de scolarité.",
+      "score": 1.0,
+      "trouves": [
+        "20%",
+        "très bien",
+        "baccalauréat"
+      ],
+      "manquants": [],
+      "duree_s": 5.57
+    },
+    {
+      "id": 7,
+      "categorie": "réductions",
+      "difficulte": "facile",
+      "question": "Quelle réduction est accordée aux étudiants ayant obtenu la mention 'bien' au baccalauréat ?",
+      "reponse": "Une réduction de 10% est accordée aux étudiants ayant obtenu la mention \"bien\" au baccalauréat.",
+      "score": 0.5,
+      "trouves": [
+        "10%"
+      ],
+      "manquants": [
+        "mention bien"
+      ],
+      "duree_s": 4.6
+    },
+    {
+      "id": 8,
+      "categorie": "réductions",
+      "difficulte": "facile",
+      "question": "Quelle réduction est accordée pour un paiement annuel effectué avant fin octobre ?",
+      "reponse": "Une réduction de 5% est accordée en cas de paiement annuel effectué avant fin octobre.",
+      "score": 1.0,
+      "trouves": [
+        "5%",
+        "octobre",
+        "paiement annuel"
+      ],
+      "manquants": [],
+      "duree_s": 6.79
+    },
+    {
+      "id": 9,
+      "categorie": "réductions",
+      "difficulte": "facile",
+      "question": "Quelle réduction est accordée aux parents travaillant dans l'enseignement ?",
+      "reponse": "Selon le contexte fourni, une réduction est accordée aux parents travaillant dans l'enseignement, mais le pourcentage exact de cette réduction n'est pas précisé dans les informations disponibles. Pour connaître le montant exact de la réduction, il est conseillé de contacter directement l'école Hightech.",
+      "score": 0.5,
+      "trouves": [
+        "enseignement"
+      ],
+      "manquants": [
+        "5%"
+      ],
+      "duree_s": 3.88
+    },
+    {
+      "id": 10,
+      "categorie": "réductions",
+      "difficulte": "moyen",
+      "question": "Quelle réduction est accordée pour la fratrie ?",
+      "reponse": "Une réduction de 10% est accordée au 2ème enfant dans le cas de la fratrie.",
+      "score": 1.0,
+      "trouves": [
+        "10%",
+        "fratrie",
+        "2ème enfant"
+      ],
+      "manquants": [],
+      "duree_s": 3.52
+    },
+    {
+      "id": 11,
+      "categorie": "double_diplome",
+      "difficulte": "moyen",
+      "question": "Quel est le montant des frais du double diplôme DevOps ?",
+      "reponse": "Le montant des frais du double diplôme DevOps à l'École Hightech est de 950 €.",
+      "score": 1.0,
+      "trouves": [
+        "950",
+        "€",
+        "DevOps"
+      ],
+      "manquants": [],
+      "duree_s": 3.21
+    },
+    {
+      "id": 12,
+      "categorie": "double_diplome",
+      "difficulte": "moyen",
+      "question": "Quel est le montant des frais du double diplôme MIAGE M1 ?",
+      "reponse": "Le montant des frais du double diplôme MIAGE M1 à l'École Hightech est de 690 €.",
+      "score": 1.0,
+      "trouves": [
+        "690",
+        "€",
+        "MIAGE M1"
+      ],
+      "manquants": [],
+      "duree_s": 3.37
+    },
+    {
+      "id": 13,
+      "categorie": "double_diplome",
+      "difficulte": "moyen",
+      "question": "Quel est le montant des frais du double diplôme MIAGE M2 ?",
+      "reponse": "Le montant des frais du double diplôme MIAGE M2 à l'École Hightech est de 490 €.",
+      "score": 1.0,
+      "trouves": [
+        "490",
+        "€",
+        "MIAGE M2"
+      ],
+      "manquants": [],
+      "duree_s": 3.73
+    },
+    {
+      "id": 14,
+      "categorie": "dossier",
+      "difficulte": "moyen",
+      "question": "Quels documents sont nécessaires pour constituer le dossier étudiant à l'inscription ?",
+      "reponse": "Voici les documents nécessaires pour constituer le dossier étudiant à l'inscription à l'École Hightech :\n\n- 1 copie certifiée conforme de la Carte d’Identité Nationale\n- 1 extrait de l’acte de naissance\n- 2 copies certifiées conformes du baccalauréat\n- 2 relevés de notes du baccalauréat\n- 3 photographies d’identité récentes\n- 3 enveloppes timbrées par an\n- 200 Dhs de frais d’étude du dossier de candidature\n- Règlement intérieur de l’école signé\n\nPour les accès directs (inscription à partir de la 2ème année) :\n- 2 copies certifiées conformes d’attestation de réussite ou diplôme\n- 2 copies certifiées conformes des relevés de notes de chaque année\n\nN’hésitez pas à contacter l’école pour toute précision supplémentaire.",
+      "score": 0.83,
+      "trouves": [
+        "acte de naissance",
+        "baccalauréat",
+        "photographies",
+        "enveloppes",
+        "règlement intérieur"
+      ],
+      "manquants": [
+        "CIN"
+      ],
+      "duree_s": 10.54
+    },
+    {
+      "id": 15,
+      "categorie": "dossier",
+      "difficulte": "facile",
+      "question": "Combien de copies certifiées conformes du baccalauréat faut-il fournir ?",
+      "reponse": "Il faut fournir 2 copies certifiées conformes du baccalauréat.",
+      "score": 1.0,
+      "trouves": [
+        "2",
+        "copies",
+        "baccalauréat"
+      ],
+      "manquants": [],
+      "duree_s": 3.18
+    },
+    {
+      "id": 16,
+      "categorie": "dossier",
+      "difficulte": "facile",
+      "question": "Combien de photographies d'identité faut-il fournir pour le dossier étudiant ?",
+      "reponse": "Pour le dossier étudiant, il faut fournir 3 photographies d’identité récentes.",
+      "score": 1.0,
+      "trouves": [
+        "3",
+        "photographies"
+      ],
+      "manquants": [],
+      "duree_s": 4.27
+    },
+    {
+      "id": 17,
+      "categorie": "dossier",
+      "difficulte": "moyen",
+      "question": "Quels documents supplémentaires sont demandés pour un accès direct à partir de la 2ème année ?",
+      "reponse": "Pour un accès direct à partir de la 2ème année (inscription parallèle), les documents supplémentaires demandés sont :\n\n- 2 copies certifiées conformes d’attestation de réussite ou du diplôme\n- 2 copies certifiées conformes des relevés de notes de chaque année\n\nCes documents s’ajoutent au dossier classique demandé pour l’inscription.",
+      "score": 1.0,
+      "trouves": [
+        "attestation de réussite",
+        "relevés de notes",
+        "chaque année"
+      ],
+      "manquants": [],
+      "duree_s": 3.71
+    },
+    {
+      "id": 18,
+      "categorie": "présentation",
+      "difficulte": "facile",
+      "question": "Depuis quelle année l'École High-Tech existe-t-elle ?",
+      "reponse": "L'École High-Tech existe depuis 1986.",
+      "score": 0.5,
+      "trouves": [
+        "1986"
+      ],
+      "manquants": [
+        "38 ans"
+      ],
+      "duree_s": 3.02
+    },
+    {
+      "id": 19,
+      "categorie": "présentation",
+      "difficulte": "facile",
+      "question": "Combien de filières accréditées l'École High-Tech propose-t-elle ?",
+      "reponse": "Je suis désolé, le contexte fourni ne précise pas le nombre exact de filières accréditées proposées par l'École High-Tech. Je vous recommande de contacter directement l'école pour obtenir cette information. Voici les coordonnées :\n\n- Téléphone : 05 37 67 09 99 / 71 / 72\n- Mobile : 06 64 08 48 48 / 06 64 86 10 53\n- Site web : www.hightech.edu",
+      "score": 0.67,
+      "trouves": [
+        "filières",
+        "accréditées"
+      ],
+      "manquants": [
+        "15"
+      ],
+      "duree_s": 3.92
+    },
+    {
+      "id": 20,
+      "categorie": "présentation",
+      "difficulte": "facile",
+      "question": "Combien de lauréats l'École High-Tech a-t-elle formés à ce jour ?",
+      "reponse": "L'École High-Tech a formé plus de 7 500 lauréats à ce jour.",
+      "score": 0.5,
+      "trouves": [
+        "lauréats"
+      ],
+      "manquants": [
+        "7500"
+      ],
+      "duree_s": 3.36
+    },
+    {
+      "id": 21,
+      "categorie": "cursus",
+      "difficulte": "moyen",
+      "question": "Quelles spécialisations sont disponibles en 4ème et 5ème années du cursus ingénierie ?",
+      "reponse": "En 4ème et 5ème années du cursus ingénierie à l'École Hightech, les spécialisations disponibles sont :\n\n- Génie Logiciel\n- Cybersécurité\n- Intelligence Artificielle & Data (AI & Data)\n\nIl existe également un Master MIAGE (Méthodes Informatiques Appliquées à la Gestion des Entreprises) en double diplomation avec un diplôme français universitaire.",
+      "score": 0.8,
+      "trouves": [
+        "Génie Logiciel",
+        "MIAGE",
+        "Intelligence Artificielle",
+        "Cybersécurité"
+      ],
+      "manquants": [
+        "Big Data"
+      ],
+      "duree_s": 3.58
+    },
+    {
+      "id": 22,
+      "categorie": "cursus",
+      "difficulte": "moyen",
+      "question": "Quels types de stages sont prévus dans le cursus ingénierie ?",
+      "reponse": "Dans le cursus ingénierie à l'École Hightech, plusieurs types de stages sont prévus :\n\n- Stage d'observation\n- Stage d'orientation\n- Stage de spécialisation\n- Stage de fin d'études\n\nCes stages permettent aux étudiants de découvrir le milieu professionnel, de s’orienter, de se spécialiser et de finaliser leur formation par une expérience pratique en entreprise.",
+      "score": 1.0,
+      "trouves": [
+        "observation",
+        "orientation",
+        "spécialisation",
+        "fin d'études"
+      ],
+      "manquants": [],
+      "duree_s": 3.58
+    },
+    {
+      "id": 23,
+      "categorie": "débouchés",
+      "difficulte": "moyen",
+      "question": "Quels sont les débouchés professionnels pour les diplômés de l'École d'Ingénierie High-Tech ?",
+      "reponse": "Les débouchés professionnels pour les diplômés de l'École d'Ingénierie High-Tech sont les suivants :\n\n- Data Scientist\n- Ingénieur Développeur\n- Ingénieur Logiciel\n- Ingénieur Génie Industriel\n- Auditeur des Systèmes d'Information\n- Ingénieur Automatisme\n\nCes métiers couvrent différents secteurs liés à l'informatique, l'industrie, l'automatisation et l'audit des systèmes d'information.",
+      "score": 0.75,
+      "trouves": [
+        "Data Scientist",
+        "Ingénieur Logiciel",
+        "Génie Industriel"
+      ],
+      "manquants": [
+        "Cybersécurité"
+      ],
+      "duree_s": 4.15
+    },
+    {
+      "id": 24,
+      "categorie": "partenariats",
+      "difficulte": "moyen",
+      "question": "Avec quelles universités françaises l'École High-Tech a-t-elle des partenariats internationaux ?",
+      "reponse": "Je suis désolé, le contexte fourni ne mentionne pas les noms des universités françaises partenaires de l'École High-Tech. Je vous recommande de contacter directement l'école pour obtenir cette information.",
+      "score": 0.0,
+      "trouves": [],
+      "manquants": [
+        "Lyon 1",
+        "INSA",
+        "Polytech Lyon"
+      ],
+      "duree_s": 4.12
+    },
+    {
+      "id": 25,
+      "categorie": "partenariats",
+      "difficulte": "moyen",
+      "question": "Combien d'étudiants ont terminé leur formation à l'international grâce aux partenariats de High-Tech ?",
+      "reponse": "Plus de 300 étudiants ont commencé à High-Tech et ont terminé leur formation à l’international en bénéficiant d’une double diplomation grâce aux partenariats de l’école.",
+      "score": 1.0,
+      "trouves": [
+        "300",
+        "international",
+        "double diplomation"
+      ],
+      "manquants": [],
+      "duree_s": 4.08
+    },
+    {
+      "id": 26,
+      "categorie": "frais_ha",
+      "difficulte": "moyen",
+      "question": "Quel est le montant des frais d'inscription annuels pour la formation en horaires aménagés ?",
+      "reponse": "Le montant des frais d'inscription annuels pour la formation en horaires aménagés à l'École Hightech est de 2 000 Dhs, payables par an à l'inscription.",
+      "score": 0.5,
+      "trouves": [
+        "inscription"
+      ],
+      "manquants": [
+        "2000"
+      ],
+      "duree_s": 3.37
+    },
+    {
+      "id": 27,
+      "categorie": "frais_ha",
+      "difficulte": "moyen",
+      "question": "Quel est le coût mensuel de la scolarité en horaires aménagés pour un étudiant de 3ème année ?",
+      "reponse": "Le coût mensuel de la scolarité en horaires aménagés pour un étudiant de 3ème année à l'École Hightech est de 2 900 Dhs par mois.",
+      "score": 0.67,
+      "trouves": [
+        "mois",
+        "3ème année"
+      ],
+      "manquants": [
+        "2 600"
+      ],
+      "duree_s": 3.47
+    },
+    {
+      "id": 28,
+      "categorie": "frais_ha",
+      "difficulte": "moyen",
+      "question": "Quel est le coût annuel de la scolarité en horaires aménagés pour les 4ème et 5ème années ?",
+      "reponse": "Le coût annuel de la scolarité en horaires aménagés (HA) pour les 4ème et 5ème années à l'École Hightech est de 29 000 Dhs par an.",
+      "score": 1.0,
+      "trouves": [
+        "29 000",
+        "4ème",
+        "5ème"
+      ],
+      "manquants": [],
+      "duree_s": 3.54
+    },
+    {
+      "id": 29,
+      "categorie": "frais_ha",
+      "difficulte": "moyen",
+      "question": "Quelle réduction est accordée aux étudiants d'une même entreprise dans la formation en horaires aménagés ?",
+      "reponse": "Une réduction de 10% est accordée aux étudiants de la même entreprise dans la formation en horaires aménagés.",
+      "score": 1.0,
+      "trouves": [
+        "10%",
+        "même entreprise"
+      ],
+      "manquants": [],
+      "duree_s": 3.48
+    },
+    {
+      "id": 30,
+      "categorie": "comparaison",
+      "difficulte": "difficile",
+      "question": "Quelle est la différence de coût mensuel entre la formation initiale et la formation en horaires aménagés pour un étudiant en 3ème année ?",
+      "reponse": "Voici la différence de coût mensuel entre la formation initiale et la formation en horaires aménagés pour un étudiant en 3ème année à l'École Hightech :\n\n- **Formation initiale :**\n  - Frais de scolarité par mois : **3 950 Dhs** (École d'Ingénierie) ou **4 400 Dhs** (École de Management)\n\n- **Formation en horaires aménagés :**\n  - Frais de scolarité par mois : **2 600 Dhs** (École d'Ingénierie) ou **2 900 Dhs** (École de Management)\n\n**Différence de coût mensuel :**\n- École d'Ingénierie : **3 950 Dhs - 2 600 Dhs = 1 350 Dhs**\n- École de Management : **4 400 Dhs - 2 900 Dhs = 1 500 Dhs**\n\n**Résumé :**\n- La formation initiale coûte **1 350 Dhs** de plus par mois (Ingénierie) et **1 500 Dhs** de plus par mois (Management) que la formation en horaires aménagés.",
+      "score": 1.0,
+      "trouves": [
+        "3 950",
+        "2 600",
+        "1 350"
+      ],
+      "manquants": [],
+      "duree_s": 5.15
+    }
+  ]
+}

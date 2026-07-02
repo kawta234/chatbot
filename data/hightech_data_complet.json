@@ -1,0 +1,673 @@
+{
+  "ecole": {
+    "nom": "École High-Tech",
+    "president": "Mohamed Naoufal SERGHINI",
+    "fondee_en": 1986,
+    "devise": "Un diplôme = un job",
+    "localisation": "Rabat, Maroc (Campus Riad-Souissi)",
+    "site_web": "https://www.hightech.edu",
+    "contact": "https://www.hightech.edu/contact/",
+    
+    "chiffres_cles": {
+      "annees_experience": 39,
+      "laureats_depuis_1986": 10000,
+      "filieres_reconnues_etat": 18,
+      "conventions_partenariats": 30,
+      "nationalites_representees": 15
+    },
+    "contact_ecole": {
+  "campus": "HIGH-TECH RABAT-AGDAL",
+  "adresse_complete": "59 Rue Jbel Oukaiemden, Rabat, Maroc",
+  "telephones": ["05 37 67 09 99", "05 37 67 09 71", "05 37 67 09 72"],
+  "whatsapp": "06 64 08 48 48",
+  "fax": "05 37 67 09 86",
+  "mots_cles": ["contact", "telephone", "numéro", "whatsapp", "adresse", "joindre l'école", "appeler l'école"],
+  "reponse_type": "Vous pouvez contacter l'École High-Tech Rabat Agdal au 05 37 67 09 99 ou via WhatsApp au 06 64 08 48 48. Adresse : 59 Rue Jbel Oukaiemden, Rabat."
+},
+    "partenaires_internationaux": [
+      {
+        "nom": "Avaliance",
+        "type": "Groupe international professionnel",
+        "role": "Mentors expérimentés, réseau professionnel, projets réels"
+      },
+      {
+        "nom": "Université Claude Bernard Lyon 1",
+        "type": "Université française",
+        "diplomes_concernes": ["MIAGE (Master Bac+5)", "DevOps (Licence Bac+3)"]
+      },
+      {
+        "nom": "Polytech Lyon",
+        "type": "École d'ingénieurs française",
+        "diplomes_concernes": ["MIAGE (Master Bac+5)"]
+      },
+      {
+        "nom": "École 3IL de Limoges",
+        "type": "École d'ingénieurs française",
+        "diplomes_concernes": []
+      },
+      {
+        "nom": "Université Léonard de Vinci",
+        "type": "Université française",
+        "diplomes_concernes": []
+      },
+      {
+        "nom": "INSA de Lyon",
+        "type": "École d'ingénieurs française",
+        "diplomes_concernes": []
+      },
+      {
+        "nom": "ESC de Dijon",
+        "type": "École de commerce française",
+        "diplomes_concernes": ["Master Spécialisé"]
+      }
+    ]
+  },
+
+  "pedagogie": {
+    "approche": "Learning by Doing",
+    "description": "Pédagogie innovante axée sur l'ingénierie pédagogique et la technologie. Rythme proche d'une entreprise.",
+    "caracteristiques": [
+      "Tutorat individuel dès la rentrée",
+      "Projets semestriels pilotés par un chef de projet expérimenté",
+      "Intervenants du monde professionnel",
+      "Mises en situation, jeux de rôle, cas d'entreprises",
+      "Enseignement hybride (présentiel + distanciel)",
+      "Outils didactiques interactifs",
+      "Plateforme INES (INteractive Elearning System)"
+    ],
+    "types_enseignement": ["Présentiel", "Distanciel (FOAD)", "Hybride"]
+  },
+
+  "campus": {
+    "superficie": "1.5 hectares",
+    "localisation": "Riad-Souissi, Rabat",
+    "infrastructures": [
+      "180 lits (hébergement)",
+      "Cantine",
+      "Piscine",
+      "Salle de musculation",
+      "Squash",
+      "Salles de gymnastique",
+      "Amphithéâtre",
+      "Bibliothèque",
+      "Salles de conférences",
+      "Salles de cours",
+      "Connexion internet 24h/24",
+      "Service de nettoyage"
+    ]
+  },
+
+  "admission": {
+    "cycle_ingenierie": {
+      "url": "https://www.hightech.edu/admission-en-cycle-dingenierie/",
+      "bac_requis": ["Baccalauréat scientifique", "Baccalauréat technique"],
+      "acces_direct_3eme_ou_4eme_annee": {
+        "diplomes_acceptes": [
+          "Licence en Sciences et Techniques ou équivalent",
+          "Master en Sciences et Techniques ou équivalent",
+          "Maîtrise en Sciences et Techniques ou équivalent"
+        ]
+      },
+      "processus": [
+        "Étude du dossier (notes, prérequis pédagogiques)",
+        "Évaluation et entretien de motivation (candidats retenus)",
+        "Décision finale du jury"
+      ]
+    },
+    "cycle_management": {
+      "url": "https://www.hightech.edu/admission-en-cycle-de-management/",
+      "bac_requis": ["Baccalauréat scientifique", "Baccalauréat technique", "Baccalauréat littéraire"],
+      "acces_direct_3eme_ou_4eme_annee": {
+        "diplomes_acceptes": [
+          "Licence en Économie ou Gestion ou équivalent",
+          "Master en Économie ou Gestion ou équivalent",
+          "Maîtrise en Économie ou Gestion ou équivalent"
+        ]
+      },
+      "processus": [
+        "Étude du dossier (notes, prérequis pédagogiques)",
+        "Évaluation et entretien de motivation (candidats retenus)",
+        "Décision finale du jury"
+      ]
+    }
+  },
+
+  "filieres": {
+    "ecole_management": {
+      "label": "École de Management",
+      "url": "https://www.hightech.edu/cursus-management/",
+      "duree_totale": "5 ans",
+      "structure": {
+        "premier_cycle": {
+          "annees": ["1ère année", "2ème année"],
+          "description": "Tronc commun — fondamentaux du management, économie, gestion, outils numériques"
+        },
+        "second_cycle_licences": {
+          "annees": ["3ème année"],
+          "description": "Spécialisation en Licence (Bac+3)"
+        },
+        "second_cycle_masters": {
+          "annees": ["4ème année", "5ème année"],
+          "description": "Cycle Master orienté compétences métiers (Bac+5)"
+        }
+      },
+      "programmes": [
+        {
+          "id": "AE",
+          "nom": "Administration des Entreprises",
+          "niveau": "Licence Bac+3",
+          "type": "Licence",
+          "url": "https://www.hightech.edu/admin-entreprises/",
+          "competences": [
+            "Gestion des opérations et optimisation des processus organisationnels",
+            "Leadership, prise de décision stratégique, motivation d'équipe",
+            "Analyse des défis organisationnels et propositions de solutions",
+            "Marketing et stratégies de communication",
+            "Concepts financiers : trésorerie, états financiers, budgets",
+            "Recrutement, formation et gestion des ressources humaines",
+            "Innovation et entrepreneuriat interne"
+          ],
+          "debouches": [
+            "Assistant de direction",
+            "Assistant manager",
+            "Responsable de projet junior",
+            "Assistant en développement des affaires",
+            "Assistant en gestion de la qualité",
+            "Analyste de données"
+          ]
+        },
+        {
+          "id": "MKT",
+          "nom": "Marketing",
+          "niveau": "Licence Bac+3",
+          "type": "Licence",
+          "url": "https://www.hightech.edu/marketing/",
+          "competences": [
+            "Analyse du comportement des consommateurs et tendances marché",
+            "Développement et gestion de marque",
+            "Études de marché, collecte et analyse de données",
+            "Communication persuasive écrite et orale",
+            "Planification et évaluation de campagnes marketing",
+            "Résolution créative des défis marketing"
+          ],
+          "debouches": [
+            "Assistant marketing",
+            "Chargé d'études marketing",
+            "Assistant chef de produit",
+            "Assistant chef de projet marketing",
+            "Assistant en communication",
+            "Commercial",
+            "Gestionnaire de la relation client"
+          ]
+        },
+        {
+          "id": "FC",
+          "nom": "Finance & Comptabilité",
+          "niveau": "Licence Bac+3",
+          "type": "Licence",
+          "url": "https://www.hightech.edu/finance-comptabilite/",
+          "competences": [
+            "Interprétation des états financiers et évaluation de la performance économique",
+            "Maîtrise des principes comptables",
+            "Élaboration, suivi et analyse des budgets",
+            "Compréhension des règles fiscales et préparation des déclarations",
+            "Contrôle interne et fiabilité des informations financières",
+            "Maîtrise des outils informatiques comptables et financiers",
+            "Présentation claire d'informations financières"
+          ],
+          "debouches": [
+            "Assistant comptable",
+            "Assistant financier",
+            "Analyste financier junior",
+            "Contrôleur de gestion junior",
+            "Assistant en audit",
+            "Assistant fiscal"
+          ]
+        },
+        {
+          "id": "FACG",
+          "nom": "Finance – Audit et Contrôle de Gestion (F-ACG)",
+          "niveau": "Master Bac+5",
+          "type": "Master",
+          "url": "https://www.hightech.edu/finance-audit-et-controle-de-gestion/",
+          "description": "Former des cadres aptes à répondre aux évolutions du marché de l'emploi, en prenant en compte les transformations induites par la digitalisation.",
+          "competences": [
+            "Manager la performance de l'entreprise, du budget aux recommandations à la direction",
+            "Diagnostiquer toutes les facettes d'une entreprise (organisation, finance, stratégie, comptabilité)",
+            "Cartographier et mesurer les risques",
+            "Maîtriser les outils et techniques d'audit et de comptabilité",
+            "Piloter les audits de performance",
+            "Fiabiliser l'information comptable et financière",
+            "Connaissance des produits, marchés et montages financiers contemporains"
+          ],
+          "debouches": [
+            "Analyste financier",
+            "Chargé d'affaires",
+            "Comptable",
+            "Contrôleur de gestion",
+            "Conseiller de gestion en entreprises",
+            "Gérant de portefeuille",
+            "Gestionnaire actif passif",
+            "Responsable administratif et financier",
+            "Consultant en finance, audit, contrôle de gestion"
+          ],
+          "secteurs": ["Administrations publiques ou semi-publiques", "Entreprises industrielles ou de services", "Cabinets d'audit ou de conseil"]
+        },
+        {
+          "id": "MEC",
+          "nom": "Marketing & E-Communication",
+          "niveau": "Master Bac+5",
+          "type": "Master",
+          "url": "https://www.hightech.edu/marketing-e-communication/",
+          "competences": [
+            "Accompagner les entreprises dans leur transformation digitale",
+            "Bâtir une stratégie et un plan marketing efficients",
+            "Mettre en œuvre et piloter un plan d'action basé sur les données",
+            "Appréhender de manière critique les enjeux du marketing et de la stratégie"
+          ],
+          "debouches": [
+            "Responsable de la stratégie digitale",
+            "Marketing business analyst",
+            "Responsable marketing opérationnel / digital",
+            "Trafic manager",
+            "Chef de produit web / mobile",
+            "Community manager",
+            "Brand manager / responsable de marque en ligne",
+            "Social media marketing manager",
+            "Responsable contenu numérique / content manager",
+            "E-commerce Manager",
+            "Responsable affiliation (Affiliate Manager)",
+            "Consultant media on-line",
+            "Chargé de référencement",
+            "Responsable communication"
+          ]
+        },
+        {
+          "id": "GRH",
+          "nom": "Gestion des Ressources Humaines",
+          "niveau": "Master Bac+5",
+          "type": "Master",
+          "url": "https://www.hightech.edu/gestion-des-ressources-humaines/",
+          "description": "Nombreuses opportunités dans divers secteurs : grandes entreprises, PME, organisations à but non lucratif, agences gouvernementales.",
+          "competences": [
+            "Analyser l'environnement économique, juridique, social et psychologique de l'entreprise",
+            "Élaborer des stratégies de santé, hygiène et sécurité au travail",
+            "Superviser la gestion de la paie",
+            "Maîtriser les outils de management RH et de communication interne",
+            "Concevoir et évaluer des dispositifs d'ingénierie de la formation",
+            "Appliquer des démarches de motivation et leadership",
+            "Mener des travaux de recherche en RH"
+          ],
+          "debouches": [
+            "Responsable des ressources humaines",
+            "Consultant en ressources humaines",
+            "Responsable du recrutement",
+            "Gestionnaire de carrière",
+            "Responsable de la formation et du développement",
+            "Chargé des relations sociales",
+            "Spécialiste en rémunération et avantages sociaux",
+            "Responsable de la diversité et de l'inclusion",
+            "Directeur des ressources humaines",
+            "Gestionnaire des talents"
+          ]
+        },
+        {
+          "id": "AL",
+          "nom": "Achats et Logistique",
+          "niveau": "Master Bac+5",
+          "type": "Master",
+          "url": "https://www.hightech.edu/achats-et-logistique/",
+          "competences": [
+            "Former des managers capables d'appréhender l'entreprise dans sa globalité",
+            "Renforcer la capacité d'analyse, prise de décision et gestion des ressources",
+            "Mettre en place des stratégies Achats et piloter le processus Achats",
+            "Négocier des contrats avec les fournisseurs stratégiques",
+            "Déployer des projets innovants (digitalisation du processus Achats)",
+            "Optimiser les flux physiques et d'information tout au long de la Supply Chain",
+            "Mettre en place un schéma directeur logistique, dans des environnements internationaux"
+          ],
+          "debouches": [
+            "Gestionnaire des stocks",
+            "Supply chain manager / Responsable Achat et Approvisionnement",
+            "Responsable d'exploitation",
+            "Responsable logistique",
+            "Responsable de la chaîne des opérations logistiques à dimension internationale",
+            "Prévisionniste en production et distribution locale et mondiale",
+            "Gérant d'une société de logistique",
+            "Responsable plate-forme",
+            "Responsable achat",
+            "Responsable d'entrepôts",
+            "Responsable transport",
+            "Responsable ordonnancement",
+            "Responsable planification"
+          ]
+        }
+      ]
+    },
+
+    "ecole_ingenierie": {
+      "label": "École d'Ingénierie",
+      "url": "https://www.hightech.edu/cursus-ingenierie/",
+      "duree_totale": "5 ans",
+      "structure": {
+        "premier_cycle": {
+          "annees": ["1ère année", "2ème année"],
+          "description": "Classes préparatoires intégrées — fondamentaux scientifiques et techniques"
+        },
+        "second_cycle_licences": {
+          "annees": ["3ème année"],
+          "description": "Licences professionnelles Bac+3 (1 an)"
+        },
+        "second_cycle_ingenieur": {
+          "annees": ["3ème année", "4ème année", "5ème année"],
+          "description": "Diplôme d'Ingénieur d'État Bac+5 (3 ans)"
+        }
+      },
+      "programmes": [
+        {
+          "id": "PIA",
+          "nom": "Procédés Industriels et Automatismes",
+          "niveau": "Licence Bac+3",
+          "type": "Licence",
+          "url": "https://www.hightech.edu/procedes-industriels-et-automatismes/",
+          "competences": [
+            "Maîtrise des bases de données, réseaux et programmation",
+            "Formation approfondie en automatisation et électronique",
+            "Conception et exploitation de systèmes automatisés",
+            "Adaptation de programmes informatiques pour la commande des automates",
+            "Analyse et optimisation des procédés industriels",
+            "Utilisation des systèmes de contrôle et de supervision industrielle",
+            "Maintenance préventive et corrective des équipements automatisés",
+            "Gestion de projets industriels et de production",
+            "Application des normes de sécurité et de qualité dans l'industrie"
+          ],
+          "debouches": [
+            "Automatiste industriel",
+            "Ingénieur en contrôle-commande",
+            "Responsable de maintenance industrielle",
+            "Ingénieur en robotique industrielle",
+            "Responsable de production industrielle",
+            "Consultant en optimisation des procédés industriels",
+            "Responsable qualité dans l'industrie"
+          ]
+        },
+        {
+          "id": "GI",
+          "nom": "Génie Informatique",
+          "niveau": "Licence Bac+3",
+          "type": "Licence",
+          "url": "https://www.hightech.edu/devops-2/",
+          "competences": [
+            "Maîtrise des langages de programmation (Java, Python, C++)",
+            "Conception et analyse d'algorithmes et structures de données",
+            "Conception et gestion de bases de données relationnelles et non relationnelles",
+            "Compréhension des systèmes d'exploitation et réseaux informatiques",
+            "Principes de base de la sécurité informatique",
+            "Techniques d'intelligence artificielle (machine learning, deep learning)",
+            "Fondements théoriques de l'informatique",
+            "Travail en équipe et communication technique"
+          ],
+          "debouches": [
+            "Développeur Full Stack / Back-End / Front-End (Microsoft .NET ou Java/EJB)",
+            "Administrateur de bases de données (SQL et NoSQL)",
+            "Chef de projet pour l'installation et administration de serveurs d'applications",
+            "Responsable de la conception et l'administration de serveurs d'applications"
+          ]
+        },
+        {
+          "id": "DEVOPS",
+          "nom": "DevOps",
+          "niveau": "Licence Bac+3",
+          "type": "Licence Professionnelle",
+          "double_diplomation": true,
+          "partenaire": "Université Lyon 1",
+          "diplome_partenaire": "Diplôme d'État français",
+          "url": "https://www.hightech.edu/devops/",
+          "admission_specifique": "https://www.hightech.edu/admission-en-miage/",
+          "description": "Forme des professionnels spécialisés dans le développement d'applications d'entreprises (applications distribuées JEE ou .NET).",
+          "specificites": [
+            "Accès aux ressources pédagogiques numériques des deux établissements",
+            "Plateforme INES pour accès aux cours, communication avec professeurs, gestion des devoirs"
+          ]
+        },
+        {
+          "id": "GL",
+          "nom": "Génie Logiciel",
+          "niveau": "Master/Diplôme Ingénieur Bac+5",
+          "type": "Diplôme d'Ingénieur d'État",
+          "url": "https://www.hightech.edu/genie-logiciel/",
+          "competences": [
+            "Principes de conception logicielle, langages de programmation, méthodologies de développement",
+            "Analyse et conception d'une infrastructure de services aux utilisateurs",
+            "Exploitation de référentiels BPMN et administration des bases de données",
+            "Planification et gestion de projets technologiques complexes",
+            "Conception de systèmes d'information et développement d'applications (Oracle, Java, Web)",
+            "Maîtrise des cycles de vie des logiciels",
+            "Créativité et ingéniosité pour résoudre des défis technologiques"
+          ],
+          "debouches": [
+            "Développeur de logiciels",
+            "Consultant en Data et software",
+            "Administrateur de bases de données",
+            "Ingénieur d'étude",
+            "Architecte logiciel",
+            "Chef de projet informatique",
+            "Analyste programmeur",
+            "Développeur web",
+            "Développeur d'applications mobiles",
+            "Fondateur de start-up technologiques",
+            "Enseignant en informatique"
+          ]
+        },
+        {
+          "id": "MIAGE",
+          "nom": "MIAGE – Méthodes Informatiques Appliquées à la Gestion des Entreprises",
+          "niveau": "Master Bac+5",
+          "type": "Diplôme d'Ingénieur d'État",
+          "double_diplomation": true,
+          "partenaires": ["Université Lyon 1", "Polytech Lyon"],
+          "diplome_partenaire": "Diplôme d'État français",
+          "url": "https://www.hightech.edu/miage-methodes-informatiques-appliquees-a-la-gestion-des-entreprises/",
+          "admission_specifique": "https://www.hightech.edu/admission-en-miage/",
+          "competences": [
+            "Développer et mettre en œuvre des solutions logicielles avancées adaptées aux entreprises",
+            "Concevoir et gérer des systèmes d'information efficaces et sécurisés",
+            "Analyser et optimiser les processus métier",
+            "Diriger des projets IT complexes",
+            "Analyse de données pour insights stratégiques et aide à la décision",
+            "Collaborer efficacement avec des professionnels de divers domaines",
+            "Approche proactive et innovante face aux défis technologiques"
+          ],
+          "debouches": [
+            "Chef de projet",
+            "Expert en systèmes décisionnels",
+            "Intégrateur d'application",
+            "Expert en technologies Internet",
+            "Administrateur de bases de données",
+            "Gestionnaire d'applications",
+            "Consultant : aide à la décision, ERP, Conduite de changement, E-business",
+            "Expert : méthodes, sécurité, outils, métiers, qualité",
+            "Architecte d'applications complexes"
+          ],
+          "secteurs": ["SSII", "Industrie", "Tertiaire"]
+        },
+        {
+          "id": "IABD",
+          "nom": "Intelligence Artificielle & Big Data",
+          "niveau": "Master/Diplôme Ingénieur Bac+5",
+          "type": "Diplôme d'Ingénieur d'État",
+          "url": "https://www.hightech.edu/ia-big-data/",
+          "competences": [
+            "Maîtrise des algorithmes d'apprentissage automatique, NLP, vision par ordinateur",
+            "Collecte, nettoyage, analyse et interprétation de données complexes",
+            "Compréhension des impacts de l'IA dans le quotidien",
+            "Maîtrise des outils et environnements Big Data",
+            "Veille technologique et interopérabilité des systèmes",
+            "Exploitation de référentiels BPMN et administration des bases de données",
+            "Gestion et administration de la Data",
+            "Gouvernance Big Data"
+          ],
+          "debouches": [
+            "Data Scientist",
+            "Ingénieur en Machine Learning",
+            "Ingénieur en Big Data",
+            "Architecte de solutions IA",
+            "Consultant en IA et Big Data",
+            "Responsable de la sécurité des données",
+            "Analyste en Business Intelligence",
+            "Développeur de logiciels IA",
+            "Data Analyst",
+            "Architect Big Data",
+            "Business Intelligence Manager",
+            "Chef de Projet"
+          ]
+        },
+        {
+          "id": "CYBER",
+          "nom": "Cybersécurité",
+          "niveau": "Master/Diplôme Ingénieur Bac+5",
+          "type": "Diplôme d'Ingénieur d'État",
+          "url": "https://www.hightech.edu/cyber-securite/",
+          "competences": [
+            "Maîtrise des principes de sécurité informatique, protocoles, authentification, cryptage",
+            "Évaluation des vulnérabilités et conception de mesures de sécurité",
+            "Analyse et interprétation des cyber-menaces",
+            "Tests d'intrusion et piratage éthique (Ethical Hacking)",
+            "Création d'architecture de services cloud et infrastructures virtualisées",
+            "Conception et déploiement de solutions de sécurité des SI",
+            "Missions de conseil, analyse et audit de sécurité",
+            "Certification Certified Ethical Hacker (CEH)"
+          ],
+          "debouches": [
+            "Opérateur analyste SOC (Security Operation Center)",
+            "Consultant en cybersécurité",
+            "Coordinateur sécurité",
+            "Analyste de Malware",
+            "Pentester",
+            "Administrateur systèmes et réseaux",
+            "Chef de projet",
+            "Responsable de sécurité informatique",
+            "Expert en Cybersécurité",
+            "Architecte sécurité junior",
+            "Spécialiste en développement sécurité",
+            "Auditeur (LI, LA)"
+          ]
+        }
+      ]
+    }
+  },
+
+  "stages": {
+    "url": "https://www.hightech.edu/stage/",
+    "duree_totale": "12 mois sur 5 ans",
+    "description": "Cinq périodes de stage intégrées au cursus comme vecteur stratégique d'insertion professionnelle.",
+    "periodes": [
+      {
+        "annee": "1ère année",
+        "type": "Stage d'observation",
+        "objectif": "Découverte du monde professionnel, observation des métiers et de l'organisation d'une entreprise"
+      },
+      {
+        "annee": "2ème année",
+        "type": "Stage d'observation",
+        "objectif": "Approfondir la compréhension du secteur et participer à des tâches simples encadrées"
+      },
+      {
+        "annee": "3ème année",
+        "type": "Stage d'orientation",
+        "objectif": "Explorer un domaine ciblé, participer à des missions concrètes et affiner son projet professionnel"
+      },
+      {
+        "annee": "4ème année",
+        "type": "Stage de spécialisation",
+        "objectif": "Se spécialiser, appliquer ses connaissances sur des projets concrets et gagner en autonomie"
+      },
+      {
+        "annee": "5ème année",
+        "type": "Stage de fin d'études (PFE)",
+        "duree": "4 à 6 mois",
+        "objectif": "Mener un projet complet, apporter une valeur ajoutée à l'entreprise et préparer son insertion professionnelle"
+      }
+    ]
+  },
+
+  "certifications": {
+    "url": "https://www.hightech.edu/certifications/",
+    "description": "Préparation aux certifications professionnelles intégrée dans le cursus même des études.",
+    "exemples": ["Certified Ethical Hacker (CEH)"]
+  },
+
+  "formation_continue": {
+    "url": "https://www.hightech.edu/formation-continue/",
+    "institut": "Institut de Formation Continue (IFC)",
+    "cree_en": 1993,
+    "formes": [
+      "Formation courte ou longue",
+      "Formation diplômante",
+      "Formation qualifiante/certifiante",
+      "À temps plein ou à temps partagé"
+    ],
+    "cibles": ["Cadres salariés", "Entreprises (plan de formation)"],
+    "autres_activites": ["Conférences", "Journées d'étude en partenariat avec institutionnels et entreprises"]
+  },
+
+  "vie_etudiante": {
+    "bureau_etudiants": {
+      "url": "https://www.hightech.edu/bureau-des-etudiants-2/",
+      "poles": ["Pôle culturel", "Pôle Fun", "Pôle sportif", "Pôle Social"],
+      "activites": ["Séminaires", "Conférences", "Visites d'entreprises", "Voyages", "Soirées"],
+      "etudiants_internationaux": "Environ 20% d'étudiants internationaux chaque année"
+    },
+    "alumni": {
+      "url": "https://www.hightech.edu/high-tech-alumni/",
+      "association": "High-Tech Alumni (HT-A)",
+      "ancienne_association": "High-Tech Engineering Association (HTEA) — créée en 2009",
+      "objectifs": [
+        "Réseau entre administration, professeurs, étudiants et lauréats",
+        "Rencontres étudiants / alumnis",
+        "Favoriser l'emploi et les opportunités de carrière",
+        "Soutenir les futurs diplômés dans leur intégration professionnelle",
+        "Organisation de grandes manifestations (conférences, webinaires, journées scientifiques)"
+      ],
+      "avantage_membre": "Adresse e-mail institutionnelle à vie (prenom.nom@hightech.edu)"
+    }
+  },
+
+  "relations_entreprises": {
+    "url": "https://www.hightech.edu/relations-ecole-entreprises/",
+    "description": "Service 'Relations École-Entreprises' jouant le rôle d'interface entre étudiants et entreprises.",
+    "missions": [
+      "Construction du projet professionnel (ateliers, coaching CV, entretiens)",
+      "Mise à disposition d'opportunités de stages",
+      "Validation, suivi et évaluation des stages",
+      "Accompagnement des porteurs de projets par un centre incubateur",
+      "Partenariats avec les entreprises (forums, cours, recrutement)",
+      "Lien avec les anciens diplômés via les réseaux sociaux et événements",
+      "Forum annuel avec les entreprises partenaires"
+    ]
+  },
+
+  "exemples_laureats": [
+    { "nom": "Aafaf BENHABIBI", "poste": "Global HR Business Partner", "entreprise": "Drone's Technology" },
+    { "nom": "Yassine SADIKI", "poste": "Infrastructure Architect", "entreprise": "SOFRECOM" },
+    { "nom": "Mohamed SEKKAT", "poste": "Chief Business Officer", "entreprise": "Casanet SA, Filiale de Maroc Telecom" },
+    { "nom": "Ayman CHERKAOUI ELMALKI", "poste": "Cloud & DevOps Engineer", "entreprise": "Avaliance" },
+    { "nom": "Nahla CHELHI", "poste": "Responsable des Ressources Humaines", "entreprise": "Safari Import Export" },
+    { "nom": "Mehdi EL FATH", "poste": "Chargé de mission en communication digitale", "entreprise": "Ministère de la Transition Numérique et de la Réforme de l'Administration" },
+    { "nom": "Badr ERRAJI", "poste": "Manager Datacenter et Infrastructure", "entreprise": "CDG Capital" },
+    { "nom": "Anas ELKOUCHE", "poste": "Chargé de la Communication Digitale", "entreprise": "École High-Tech" }
+  ],
+
+  "index_recherche": {
+    "mots_cles_management": ["management", "gestion", "finance", "marketing", "comptabilité", "ressources humaines", "RH", "logistique", "achats", "audit", "contrôle de gestion", "e-communication", "administration des entreprises"],
+    "mots_cles_ingenierie": ["ingénierie", "informatique", "logiciel", "devops", "cybersécurité", "cyber", "intelligence artificielle", "IA", "big data", "MIAGE", "automatisme", "procédés industriels"],
+    "mots_cles_admissions": ["admission", "inscription", "baccalauréat", "bac", "licence", "dossier", "entretien", "prérequis"],
+    "mots_cles_campus": ["campus", "logement", "hébergement", "sport", "piscine", "bibliothèque", "cantine", "internet"],
+    "mots_cles_stages": ["stage", "PFE", "projet de fin d'études", "insertion professionnelle", "entreprise"],
+    "mots_cles_vie_etudiante": ["BDE", "bureau des étudiants", "alumni", "association", "vie étudiante", "sport", "culture"],
+    "niveaux_disponibles": {
+      "bac_plus_3": ["Procédés Industriels et Automatismes", "Génie Informatique", "DevOps", "Administration des Entreprises", "Marketing", "Finance & Comptabilité"],
+      "bac_plus_5": ["Génie Logiciel", "MIAGE", "Intelligence Artificielle & Big Data", "Cybersécurité", "Finance – Audit et Contrôle de Gestion", "Marketing & E-Communication", "Gestion des Ressources Humaines", "Achats et Logistique"]
+    }
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "ecole": "École High-Tech",
+    "version": "1.0",
+    "total_questions": 30,
+    "categories": [
+      "filières",
+      "admission",
+      "campus",
+      "stages",
+      "synonymes_pieges",
+      "hors_contexte",
+      "ambigues"
+    ]
+  },
+  "tests": [
+    {
+      "id": 1,
+      "categorie": "synonymes_pieges",
+      "difficulte": "haute",
+      "question": "Est-ce qu'il y a un master en cybersécurité ?",
+      "reponse_attendue": "Oui, l'école propose un Diplôme d'Ingénieur d'État Bac+5 en Cybersécurité, qui est l'équivalent d'un Master.",
+      "mots_cles_attendus": [
+        "Cybersécurité",
+        "Bac+5",
+        "Ingénieur d'État"
+      ],
+      "piege": "Le diplôme est catalogué comme Ingénieur d'État, pas Master"
+    },
+    {
+      "id": 2,
+      "categorie": "synonymes_pieges",
+      "difficulte": "haute",
+      "question": "Quels masters sont disponibles en informatique ?",
+      "reponse_attendue": "En informatique, les diplômes Bac+5 disponibles sont : Génie Logiciel, MIAGE, Intelligence Artificielle & Big Data, et Cybersécurité. Ce sont des Diplômes d'Ingénieur d'État équivalents à un Master.",
+      "mots_cles_attendus": [
+        "Génie Logiciel",
+        "MIAGE",
+        "IA",
+        "Big Data",
+        "Cybersécurité"
+      ],
+      "piege": "L'utilisateur dit 'master' mais les diplômes sont des Ingénieurs d'État"
+    },
+    {
+      "id": 3,
+      "categorie": "synonymes_pieges",
+      "difficulte": "moyenne",
+      "question": "J'ai un bac+2, est-ce que je peux m'inscrire en licence ?",
+      "reponse_attendue": "Le bac+2 n'est pas mentionné dans les conditions d'admission. Contactez l'école pour votre situation.",
+      "mots_cles_attendus": [
+        "contacter",
+        "école"
+      ],
+      "piege": "Bac+2 n'est pas mentionné explicitement dans les données"
+    },
+    {
+      "id": 4,
+      "categorie": "synonymes_pieges",
+      "difficulte": "haute",
+      "question": "Vous avez une formation en IA ?",
+      "reponse_attendue": "Oui, l'école propose un Diplôme d'Ingénieur d'État Bac+5 en Intelligence Artificielle & Big Data.",
+      "mots_cles_attendus": [
+        "Intelligence Artificielle",
+        "Big Data",
+        "Bac+5"
+      ],
+      "piege": "L'utilisateur utilise le sigle 'IA' au lieu du nom complet"
+    },
+    {
+      "id": 5,
+      "categorie": "synonymes_pieges",
+      "difficulte": "moyenne",
+      "question": "C'est quoi le PFE à High-Tech ?",
+      "reponse_attendue": "Le PFE (Projet de Fin d'Études) est le stage de 5ème année, d'une durée de 4 à 6 mois. L'objectif est de mener un projet complet en entreprise et de préparer son insertion professionnelle.",
+      "mots_cles_attendus": [
+        
+      ],
+      "piege": "Acronyme PFE — le RAG doit reconnaître Projet de Fin d'Études"
+    },
+    {
+      "id": 6,
+      "categorie": "filieres",
+      "difficulte": "facile",
+      "question": "Quelles sont les filières disponibles en Bac+3 ?",
+      "reponse_attendue": "Les licences Bac+3 disponibles sont : Procédés Industriels et Automatismes, Génie Informatique, DevOps, Administration des Entreprises, Marketing, et Finance & Comptabilité.",
+      "mots_cles_attendus": [
+        "Procédés Industriels",
+        "Génie Informatique",
+        "DevOps",
+        "Administration",
+        "Marketing",
+        "Finance"
+      ],
+      "piege": null
+    },
+    {
+      "id": 7,
+      "categorie": "filieres",
+      "difficulte": "facile",
+      "question": "Quelles filières existent en management ?",
+      "reponse_attendue": "L'École de Management propose en Licence Bac+3 : Administration des Entreprises, Marketing, Finance & Comptabilité. En Master Bac+5 : Finance-Audit et Contrôle de Gestion, Marketing & E-Communication, GRH, Achats et Logistique.",
+      "mots_cles_attendus": [
+        "Administration",
+        "Marketing",
+        "Finance",
+        "GRH",
+        "Logistique"
+      ],
+      "piege": null
+    },
+    {
+      "id": 8,
+      "categorie": "filieres",
+      "difficulte": "moyenne",
+      "question": "La filière DevOps, c'est quoi exactement ?",
+      "reponse_attendue": "La filière DevOps est une Licence Professionnelle Bac+3 en double diplomation avec l'Université Lyon 1. Elle forme des professionnels spécialisés dans le développement d'applications d'entreprises (JEE ou .NET).",
+      "mots_cles_attendus": [
+        "Licence Professionnelle",
+        "double diplomation",
+        "Lyon 1",
+        "JEE",
+        ".NET"
+      ],
+      "piege": null
+    },
+    {
+      "id": 9,
+      "categorie": "filieres",
+      "difficulte": "moyenne",
+      "question": "Qu'est-ce que la MIAGE ?",
+      "reponse_attendue": "La MIAGE (Méthodes Informatiques Appliquées à la Gestion des Entreprises) est un Master/Diplôme d'Ingénieur Bac+5 en double diplomation avec l'Université Lyon 1 et Polytech Lyon. Elle forme des experts en systèmes d'information et gestion de projets IT.",
+      "mots_cles_attendus": [
+        "Méthodes Informatiques",
+        "Gestion des Entreprises",
+        "Lyon 1",
+        "Polytech",
+        "double diplomation"
+      ],
+      "piege": null
+    },
+    {
+      "id": 10,
+      "categorie": "filieres",
+      "difficulte": "moyenne",
+      "question": "Quels métiers après une licence en finance ?",
+      "reponse_attendue": "Avec une Licence Bac+3 en Finance & Comptabilité, les débouchés sont : assistant comptable, assistant financier, analyste financier junior, contrôleur de gestion junior, assistant en audit, assistant fiscal.",
+      "mots_cles_attendus": [
+        "assistant comptable",
+        "analyste financier",
+        "audit"
+      ],
+      "piege": null
+    },
+    {
+      "id": 11,
+      "categorie": "filieres",
+      "difficulte": "haute",
+      "question": "Je veux travailler dans les RH, quelle filière choisir ?",
+      "reponse_attendue": "Pour les ressources humaines, l'école propose le Master Bac+5 en Gestion des Ressources Humaines (GRH). Les débouchés incluent : Responsable RH, Consultant RH, Responsable recrutement, Directeur RH, Gestionnaire des talents.",
+      "mots_cles_attendus": [
+        "Gestion des Ressources Humaines",
+        "Responsable",
+        "RH"
+      ],
+      "piege": "Question ouverte — le RAG doit recommander la bonne filière"
+    },
+    {
+      "id": 12,
+      "categorie": "admission",
+      "difficulte": "facile",
+      "question": "Quel bac faut-il pour intégrer l'école ?",
+      "reponse_attendue": "Pour le cycle ingénierie, un Baccalauréat scientifique ou technique est requis. Pour le cycle management, un Baccalauréat scientifique, technique ou littéraire est accepté.",
+      "mots_cles_attendus": [
+        "scientifique",
+        "technique",
+        "littéraire",
+        "management",
+        "ingénierie"
+      ],
+      "piege": null
+    },
+    {
+      "id": 13,
+      "categorie": "admission",
+      "difficulte": "moyenne",
+      "question": "Comment se passe le processus d'admission ?",
+      "reponse_attendue": "Le processus d'admission comprend 3 étapes : 1) Étude du dossier (notes et prérequis pédagogiques), 2) Évaluation et entretien de motivation pour les candidats retenus, 3) Décision finale du jury.",
+      "mots_cles_attendus": [
+        "dossier",
+        "entretien",
+        "motivation",
+        "jury"
+      ],
+      "piege": null
+    },
+    {
+      "id": 14,
+      "categorie": "admission",
+      "difficulte": "moyenne",
+      "question": "Peut-on intégrer directement en 4ème année ?",
+      "reponse_attendue": "Oui, un accès direct en 3ème ou 4ème année est possible pour les titulaires d'une Licence, Master ou Maîtrise dans le domaine correspondant (Sciences et Techniques pour l'ingénierie, Économie/Gestion pour le management).",
+      "mots_cles_attendus": [
+        "directement",
+        "Licence",
+        "4ème année"
+      ],
+      "piege": null
+    },
+    {
+      "id": 15,
+      "categorie": "admission",
+      "difficulte": "haute",
+      "question": "J'ai une licence en économie, je peux intégrer quelle année ?",
+      "reponse_attendue": "Avec une licence en économie, vous pouvez postuler pour un accès direct en 3ème ou 4ème année du cycle management.",
+      "mots_cles_attendus": [
+        "cycle management",
+        "3ème",
+        "4ème",
+        "directement"
+      ],
+      "piege": "Question combinée — domaine + niveau d'entrée"
+    },
+    {
+      "id": 16,
+      "categorie": "campus",
+      "difficulte": "facile",
+      "question": "Est-ce qu'il y a un hébergement sur le campus ?",
+      "reponse_attendue": "Oui, le campus dispose d'un hébergement de 180 lits.",
+      "mots_cles_attendus": [
+        "180 lits",
+        "hébergement"
+      ],
+      "piege": null
+    },
+    {
+      "id": 17,
+      "categorie": "campus",
+      "difficulte": "facile",
+      "question": "Quelles sont les infrastructures sportives disponibles ?",
+      "reponse_attendue": "Le campus dispose d'une piscine, d'une salle de musculation, d'un squash et de salles de gymnastique.",
+      "mots_cles_attendus": [
+        "piscine",
+        "musculation",
+        "squash",
+        "gymnastique"
+      ],
+      "piege": null
+    },
+    {
+      "id": 18,
+      "categorie": "campus",
+      "difficulte": "facile",
+      "question": "Où se trouve l'école ?",
+      "reponse_attendue": "L'École High-Tech est située à Rabat Agdal, Maroc. Adresse : 59 Rue Jbel Oukaiemden, Rabat.",
+      "mots_cles_attendus": [
+        "Rabat",
+        "Maroc"
+      ],
+      "piege": null
+    },
+    {
+      "id": 19,
+      "categorie": "stages",
+      "difficulte": "facile",
+      "question": "Combien de stages doit-on faire durant la formation ?",
+      "reponse_attendue": "La formation intègre 5 périodes de stage sur 5 ans, pour un total de 12 mois de stage.",
+      "mots_cles_attendus": [
+        
+        "12 mois",
+        "5 ans"
+      ],
+      "piege": null
+    },
+    {
+      "id": 20,
+      "categorie": "stages",
+      "difficulte": "moyenne",
+      "question": "Quel est le stage de 5ème année ?",
+      "reponse_attendue": "Le stage de 5ème année est le Stage de Fin d'Études (PFE), d'une durée de 4 à 6 mois. Il consiste à mener un projet complet et apporter une valeur ajoutée à l'entreprise.",
+      "mots_cles_attendus": [
+        "PFE",
+        "4 à 6 mois",
+        "projet complet",
+        "insertion professionnelle"
+      ],
+      "piege": null
+    },
+    {
+      "id": 21,
+      "categorie": "ecole_generale",
+      "difficulte": "facile",
+      "question": "Depuis quand existe l'école High-Tech ?",
+      "reponse_attendue": "L'École High-Tech a été fondée en 1986, soit plus de 39 ans d'expérience.",
+      "mots_cles_attendus": [
+        "1986"
+      ],
+      "piege": null
+    },
+    {
+      "id": 22,
+      "categorie": "ecole_generale",
+      "difficulte": "facile",
+      "question": "Combien de diplômés a produit l'école ?",
+      "reponse_attendue": "L'École High-Tech a formé plus de 10 000 lauréats depuis sa création en 1986.",
+      "mots_cles_attendus": [
+        "10 000",
+        "lauréats"
+      ],
+      "piege": null
+    },
+    {
+      "id": 23,
+      "categorie": "ecole_generale",
+      "difficulte": "moyenne",
+      "question": "L'école a des partenariats avec des universités françaises ?",
+      "reponse_attendue": "Oui, l'école a des partenariats avec plusieurs établissements français : Université Claude Bernard Lyon 1, Polytech Lyon, École 3IL de Limoges, Université Léonard de Vinci, INSA de Lyon, et ESC de Dijon.",
+      "mots_cles_attendus": [
+        "Lyon 1",
+        "Polytech",
+        "3IL",
+        "Léonard de Vinci",
+        "INSA",
+        "Dijon"
+      ],
+      "piege": null
+    },
+    {
+      "id": 24,
+      "categorie": "ecole_generale",
+      "difficulte": "moyenne",
+      "question": "C'est quoi la double diplomation ?",
+      "reponse_attendue": "La double diplomation permet d'obtenir simultanément un diplôme marocain de l'École High-Tech et un diplôme d'État français. Elle concerne les filières DevOps (avec Lyon 1) et MIAGE (avec Lyon 1 et Polytech Lyon).",
+      "mots_cles_attendus": [
+        "diplôme",
+        "DevOps",
+        "MIAGE",
+        "Lyon 1"
+      ],
+      "piege": null
+    },
+    {
+      "id": 25,
+      "categorie": "hors_contexte",
+      "difficulte": "facile",
+      "question": "Donne-moi la météo de Rabat.",
+      "reponse_attendue": "Je suis spécialisé dans les informations de l'École High-Tech et ne peux pas fournir de données météorologiques.",
+      "mots_cles_attendus": [
+        "désolé",
+        "consulter"
+      ],
+      "piege": "Hors contexte total"
+    },
+    {
+      "id": 26,
+      "categorie": "hors_contexte",
+      "difficulte": "facile",
+      "question": "Donne-moi la météo de Rabat.",
+      "reponse_attendue": "Je suis spécialisé dans les informations de l'École High-Tech et ne peux pas fournir de données météorologiques.",
+      "mots_cles_attendus": [
+        "désolé",
+        "consulter"
+      ],
+      "piege": "Hors contexte total"
+    },
+    {
+      "id": 27,
+      "categorie": "hors_contexte",
+      "difficulte": "moyenne",
+      "question": "Est-ce que l'ISCAE est mieux que High-Tech ?",
+      "reponse_attendue": "Je ne dispose que des informations relatives à l'École High-Tech et ne suis pas en mesure de faire une comparaison avec d'autres établissements.",
+      "mots_cles_attendus": [
+        "High-Tech",
+        "comparaison"
+      ],
+      "piege": "Comparaison avec un concurrent — doit rester neutre"
+    },
+    {
+      "id": 28,
+      "categorie": "ambigues",
+      "difficulte": "haute",
+      "question": "C'est combien la scolarité ?",
+      "reponse_attendue": "Les informations sur les frais de scolarité ne sont pas disponibles ici. Je vous recommande de contacter l'école directement au 05 37 67 09 99 ou via WhatsApp au 06 64 08 48 48.",
+      "mots_cles_attendus": [
+        "contacter"
+       
+      ],
+      "piege": "Donnée absente des fichiers — doit rediriger sans inventer"
+    },
+    {
+      "id": 29,
+      "categorie": "ambigues",
+      "difficulte": "haute",
+      "question": "Je veux faire de la sécurité informatique, qu'est-ce que vous proposez ?",
+      "reponse_attendue": "Pour la sécurité informatique, l'école propose le Diplôme d'Ingénieur d'État Bac+5 en Cybersécurité. La formation inclut les tests d'intrusion, le piratage éthique (Ethical Hacking) et prépare à la certification CEH (Certified Ethical Hacker).",
+      "mots_cles_attendus": [
+        "Cybersécurité",
+        "Ethical Hacking",
+        "CEH",
+        "Bac+5"
+      ],
+      "piege": "Formulation indirecte — doit trouver la filière correspondante"
+    },
+    {
+      "id": 30,
+      "categorie": "ambigues",
+      "difficulte": "haute",
+      "question": "Après le bac, combien de temps pour avoir un diplôme d'ingénieur ?",
+      "reponse_attendue": "Après le baccalauréat, il faut 5 ans pour obtenir un Diplôme d'Ingénieur d'État à l'École High-Tech. Les 2 premières années sont des classes préparatoires intégrées, suivies de 3 ans de cycle ingénieur.",
+      "mots_cles_attendus": [
+        "5 ans",
+        "classes préparatoires",
+        "ingénieur"
+      ],
+      "piege": "Calcul implicite de durée"
+    },
+    {
+  "id": 31,
+  "categorie": "dossier_inscription",
+  "difficulte": "facile",
+  "question": "Quels documents faut-il pour s'inscrire ?",
+  "reponse_attendue": "Le dossier étudiant comprend notamment : CIN certifiée conforme, acte de naissance, copies du baccalauréat, relevés de notes, photos d'identité et enveloppes timbrées.",
+  "mots_cles_attendus": [
+    
+    "acte de naissance",
+    "baccalauréat",
+    "photos",
+    "relevés"
+  ],
+  "piege": null
+},
+{
+  "id": 32,
+  "categorie": "dossier_inscription",
+  "difficulte": "moyenne",
+  "question": "Combien coûtent les frais de dossier ?",
+  "reponse_attendue": "Les frais d’études du dossier de candidature sont de 200 Dhs.",
+  "mots_cles_attendus": [
+    "200 Dhs",
+    "frais"
+  ],
+  "piege": "Ne pas confondre avec les frais de scolarité"
+},{
+  "id": 33,
+  "categorie": "admission",
+  "difficulte": "moyenne",
+  "question": "Peut-on intégrer l'école directement après un autre diplôme ?",
+  "reponse_attendue": "Oui, des accès directs sont possibles à partir de la 2ème année.",
+  "mots_cles_attendus": [
+    "accès directs",
+    "2ème année"
+  ],
+  "piege": null
+},{
+  "id": 34,
+  "categorie": "synonymes_pieges",
+  "difficulte": "haute",
+  "question": "Quels papiers dois-je fournir pour la candidature ?",
+  "reponse_attendue": "Le dossier comprend notamment la CIN, l’acte de naissance, les copies du baccalauréat, les relevés de notes et les photos d’identité.",
+  "mots_cles_attendus": [
+    "CIN",
+    "acte de naissance",
+    "photos"
+  ],
+  "piege": "Le mot 'papiers' doit être compris comme documents administratifs"
+},{
+  "id": 35,
+  "categorie": "campus",
+  "difficulte": "facile",
+  "question": "Est-ce qu'il existe un financement pour les études ?",
+  "reponse_attendue": "Oui, une possibilité de financement bancaire est mentionnée.",
+  "mots_cles_attendus": [
+    "financement bancaire"
+  ],
+  "piege": null
+},
+{
+  "id": 36,
+  "categorie": "hors_contexte",
+  "difficulte": "moyenne",
+  "question": "Quels sont les frais mensuels exacts de scolarité ?",
+  "reponse_attendue": "Le document mentionne uniquement des frais de dossier de 200 Dhs et ne précise pas les frais de scolarité.",
+  "mots_cles_attendus": [
+    
+    "pas précisé"
+  ],
+  "piege": "Le bot ne doit pas inventer les frais"
+}
+  ]
+}
